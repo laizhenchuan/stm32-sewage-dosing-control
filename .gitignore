@@ -1,0 +1,24 @@
+# Strictly exclude JLCEDA / EasyEDA Pro project & source files
+*.epro
+*.epro2
+*.eprj
+*.eprj3
+*.esch
+*.esch2
+*.epcb
+*.epcb2
+*.epan
+*.epan2
+*.lceda
+*.lceda_*
+*.json.bak
+
+# Exclude Word / thesis documents and temporary files
+*.docx
+*.doc
+~$*
+*.bak
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
